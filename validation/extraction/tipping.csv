@@ -1,0 +1,3 @@
+﻿question,pooled_positive,n_rows,pooled,mean_report_share,changes_for_at_most_half,changes_for_below_half,min_reports_pooled,min_reports_equal,n_reports,positive_medians,negative_medians,tied_medians,sign_p,sign_flips_for_p_ge_05,p_one_flip_before,p_at_threshold
+RQ2,303,342,0.8859649122807017,0.9334488900665371,132,133,4,23,51,48,2,1,2.2666313270747196e-12,16,0.032839137564268484,0.06490864707227217
+RQ3,50,71,0.704225352112676,0.886967418546366,15,15,3,8,19,17,2,0,0.000728607177734375,3,0.0192108154296875,0.063568115234375

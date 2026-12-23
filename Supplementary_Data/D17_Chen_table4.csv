@@ -1,0 +1,19 @@
+﻿report_id,doi,location,atlas,edge,features,accuracy_pct,role,unit_key,strong_single_pct,delta_vs_strong_pp,fixed_edge_reference_pct,fixed_edge_reference_unit,delta_fixed_pp,new_observations,screen_id
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM,sMRI,73.3,Single MRI reference,,92.4,,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM,fMRI,74.9,Fusion,RQ3-Prior-F068,92.4,-17.5,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM,sMRI + fMRI,76.4,Fusion,RQ3-Prior-F069,92.4,-16.0,74.9,RQ3-Prior-F068,1.5,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,FBM,sMRI,71.8,Fusion,RQ3-Prior-F070,92.4,-20.6,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,FBM,fMRI,92.4,Single MRI reference,,92.4,,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,FBM,sMRI + fMRI,95.8,Fusion,RQ3-Prior-F071,92.4,3.4,92.4,Pure fMRI arm,3.4,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM-FBM,sMRI,72.2,Fusion,RQ3-Prior-F072,92.4,-20.2,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM-FBM,fMRI,94.0,Fusion,RQ3-Prior-F073,92.4,1.6,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,AAL,GMM-FBM,sMRI + fMRI,91.1,Fusion,RQ3-Prior-F074,92.4,-1.3,94.0,RQ3-Prior-F073,-2.9,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM,sMRI,78.2,Single MRI reference,,92.9,,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM,fMRI,74.7,Fusion,RQ3-Prior-F075,92.9,-18.2,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM,sMRI + fMRI,76.7,Fusion,RQ3-Prior-F076,92.9,-16.2,74.7,RQ3-Prior-F075,2.0,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,FBM,sMRI,75.1,Fusion,RQ3-Prior-F077,92.9,-17.8,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,FBM,fMRI,92.9,Single MRI reference,,92.9,,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,FBM,sMRI + fMRI,94.2,Fusion,RQ3-Prior-F078,92.9,1.3,92.9,Pure fMRI arm,1.3,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM-FBM,sMRI,74.2,Fusion,RQ3-Prior-F079,92.9,-18.7,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM-FBM,fMRI,90.0,Fusion,RQ3-Prior-F080,92.9,-2.9,,,,0,B1875
+OLD-153,10.3389/fnins.2023.1140801,JATS Table 4,BNA,GMM-FBM,sMRI + fMRI,93.3,Fusion,RQ3-Prior-F081,92.9,0.4,90.0,RQ3-Prior-F080,3.3,0,B1875

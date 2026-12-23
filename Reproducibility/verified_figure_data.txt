@@ -1,0 +1,7 @@
+Fig. 4 | Seven sets of quartiles, model/site differences and split criteria.
+Fig. 7A | accuracy higher, tied, lower: 26 2 4
+Fig. 7A | F1 higher, tied, lower: 20 0 12
+Fig. 7A | AUROC higher, tied, lower: 17 0 15
+Fig. 7B–D | Four training and aggregation combinations, three control contrasts and six sites.
+Fig. 8 | Six analysis sets, three omissions, 15 Lu comparisons and six paired Chen configurations.
+Fig. S5 | Sixteen masking estimates, three expected overlaps and the 98-report D15/D16 classification.

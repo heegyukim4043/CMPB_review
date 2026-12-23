@@ -1,0 +1,4 @@
+﻿max_pp,min_count,max_count,min_fraction,max_fraction,min_percent,max_percent,removable_individually,creatable_individually
+0.06,17,18,17/111,18/110,15.315315,16.363636,0,3
+0.5,16,18,16/110,18/110,14.545455,16.363636,5,8
+1.0,15,18,15/106,18/110,14.150943,16.363636,9,17

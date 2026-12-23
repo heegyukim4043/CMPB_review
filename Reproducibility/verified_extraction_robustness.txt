@@ -1,0 +1,34 @@
+D03 arithmetic: 1318 RQ1=853 RQ2=394 RQ3=71
+D12: 833/833 linked by unit key. D03 only: {'RQ1_Luo_generator': 9, 'RQ1_recovery_only': 11}
+D13: 394/396 linked by unit key. D03 only: {}
+D14: 71/85 linked by unit key. D03 only: {}
+D36: 113 internally checked, 108 with both pairs in D03.
+Source register: 206 rows, 16 reports, 95 linked to primary RQ2.
+RQ1 sensitivity / RQ2 sensitivity / primary RQ2: 89 22 95
+Changed comparisons: 4 from 2 reports. C103 and C105 share y00.
+Binomial reference only (nonrandom, dependent): value 4 / 206 1.9417% [0.5315%, 4.8968%]
+Binomial reference only (nonrandom, dependent): sign 1 / 206 0.4854% [0.0123%, 2.6749%]
+Fixed selection: prior_candidate_values 302 / 342 median 2.685 pp, reversals 17 / 110
+Fixed selection: current_ledger 303 / 342 median 2.715 pp, reversals 17 / 110
+RQ1 median 2.40 pp. To fall below 2 pp: 74 rows.
+4.900% -> k=41/17/4, 2.16-2.78 pp, 83.6%-93.6%, 64.8%-76.1%
+10.000% -> k=84/35/8, 1.83-3.10 pp, 78.4%-98.8%, 59.2%-81.7%
+20.000% -> k=167/69/15, 1.28-4.20 pp, 68.4%-100.0%, 49.3%-91.5%
+RQ2: 303/342, equal reports 93.34%. At most half after 132 gains or 4/51 reports (pooled), 23/51 (equal).
+Signs +48 -2 ties 1, p=2.26663e-12. Need 16 positive-to-negative medians: p=0.032839 to 0.064909.
+RQ2 target 4.900% (17 rows). Covered 17-64, mean 30.32/342 (8.9%). Minimum 73.10%, central 95% 74.85%-85.09%. P(>half) 100.00000%.
+RQ2 target 10.000% (35 rows). Covered 35-82, mean 46.70/342 (13.7%). Minimum 67.84%, central 95% 70.18%-80.12%. P(>half) 100.00000%.
+RQ2 target 20.000% (69 rows). Covered 69-116, mean 80.82/342 (23.6%). Minimum 57.89%, central 95% 60.82%-72.22%. P(>half) 100.00000%.
+RQ3: 50/71, equal reports 88.70%. At most half after 15 gains or 3/19 reports (pooled), 8/19 (equal).
+Signs +17 -2 ties 0, p=0.000728607. Need 3 positive-to-negative medians: p=0.019211 to 0.063568.
+RQ3 target 4.900% (4 rows). Covered 4-18, mean 8.05/71 (11.3%). Minimum 54.93%, central 95% 56.34%-66.20%. P(>half) 100.00000%.
+RQ3 target 10.000% (8 rows). Covered 8-22, mean 12.26/71 (17.3%). Minimum 49.30%, central 95% 50.70%-64.79%. P(>half) 99.06479%.
+RQ3 target 20.000% (15 rows). Covered 15-29, mean 18.79/71 (26.5%). Minimum 39.44%, central 95% 42.25%-63.38%. P(>half) 55.07574%.
+D36: 312 unique cells, 105 sets, 113 contrasts, baseline 17/110.
+One cell <= 0.06 pp: counts [17, 18], shares 17/111 to 18/110, individually removable 0, creatable 3.
+One cell <= 0.50 pp: counts [16, 17, 18], shares 16/110 to 18/110, individually removable 5, creatable 8.
+One cell <= 1.00 pp: counts [15, 16, 17, 18], shares 15/106 to 18/110, individually removable 9, creatable 17.
+B0660 added to D36 (temporal only): 18/112
+B0660 added to D36 (temporal and spatial combined): 19/114
+Alternative ties C039 and C043 treated as losses: 19/110. If C015 also becomes a full gain: 19/111.
+Checks use the distributed ledgers and reconciliation log. No independent re-extraction or estimate of omissions.

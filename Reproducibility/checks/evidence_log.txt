@@ -1,0 +1,4 @@
+Core grids: 12 reports, 113 contrasts, 17 reversals; all DOI and count links checked.
+Fusion: 71 primary, 50 positive, 65 matched, 6 additional: [('B1440', 'RQ3-New-M073', 'positive'), ('B0435', 'RQ3-R13-001', 'positive'), ('B0435', 'RQ3-R13-002', 'positive'), ('B0435', 'RQ3-R13-003', 'positive'), ('B0435', 'RQ3-R13-004', 'positive'), ('B0435', 'RQ3-R13-005', 'positive')]
+D07 assessment records: 25 Counter({'Excluded': 22, 'Eligible without linked result': 1, 'Boundary': 1, 'Eligible with results': 1})
+D27 missing rationale: 83

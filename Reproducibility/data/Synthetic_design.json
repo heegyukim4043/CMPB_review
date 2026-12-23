@@ -1,0 +1,16 @@
+{
+  "train_pairs": 240,
+  "test_pairs": 120,
+  "phase_balance": 6,
+  "data_seed": 140016,
+  "basis_seed": 41001,
+  "windows": 6,
+  "frames_per_window": 18,
+  "epochs": 28,
+  "parameters": 50145,
+  "model_sha256": "ee6a6949fbcdaff112d8f5d773c463d8a7befe00220e481a64b715f311fc01c2",
+  "inputs_sha256": "699bf13268c1049cc01f331f5ba39a48e641fc548ca3afabf1b0a89a1048c8e8",
+  "torch": "2.8.0+cpu",
+  "numpy": "2.0.2",
+  "python": "3.9.13"
+}

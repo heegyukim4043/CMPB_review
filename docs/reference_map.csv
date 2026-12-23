@@ -1,0 +1,32 @@
+screen_id,doi,manuscript_reference,role,title
+B0252,10.1007/s12539-024-00651-w,,fusion,Bilinear Perceptual Fusion Algorithm Based on Brain Functional and Structural Data for ASD Diagnosis and Regions of Interest Identification
+B0285,10.1016/j.artmed.2024.102990,,fusion,MMF-NNs: Multi-modal Multi-granularity Fusion Neural Networks for brain networks and its application to epilepsy identification
+B0330,10.1016/j.bspc.2025.109123,32,fusion,Intra- and Inter-Modality Interactions Region Alignment Fusion for Alzheimer's disease diagnosis
+B0349,10.1016/j.bspc.2026.110842,20,component,CGFB-GNN: Explainable spatio-temporal GNN for cognition-guided functional brain network
+B0435,10.1016/j.eswa.2025.131003,17,component|fusion,Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection
+B0530,10.1016/j.media.2026.104218,,fusion,Enhanced multimodal MRI classification of schizophrenia through cross-attention graph neural networks
+B0558,10.1016/j.neucom.2025.131509,15,component,Multi-Modal Dynamic Brain Graph Representation Learning for Brain Disorder Diagnosis Via Temporal Sequence Model
+B0604,10.1016/j.neunet.2025.108530,,fusion,Early Alzheimer's disease classification via structure and feature-based graph attention network from multi-center data
+B0634,10.1016/j.neuroimage.2025.121013,25,fusion|extended,Multi-channel spatio-temporal graph attention contrastive network for brain disease diagnosis
+B0654,10.1016/j.neuroscience.2026.07.029,,fusion,Multimodal neuroimaging fusion with hierarchical structure-function coupling for autism spectrum disorder diagnosis
+B0660,10.1016/j.patcog.2025.112006,26,extended,Graph pre-trained framework with spatio-temporal importance masking and fine-grained optimizing for neural decoding
+B0762,10.1093/cercor/bhad521,,fusion,Comprehensive exploration of multi-modal and multi-branch imaging markers for autism diagnosis and interpretation: insights from an advanced deep learning model
+B1436,10.1109/tbme.2026.3670101,21,component,MLC-GCN: Multi-Level Generated Connectome Based GCN for AD Detection
+B1440,10.1109/tbme.2026.3722610,,fusion,Latent Koopman Dynamics of Brain Structure–Function Coupling for Identifying Adolescent Prenatal Drug Exposure
+B1501,10.1109/tim.2025.3551032,19,component,Long-Interval Spatio-Temporal Graph Convolution for Brain Disease Diagnosis
+B1503,10.1109/tim.2025.3568941,22,component,Multiscale Spatial–Temporal Graph Attention Network for fMRI Brain Disease Classification
+B1531,10.1109/TMI.2023.3274351,,fusion,Multi-connectivity representation learning network for major depressive disorder diagnosis
+B1533,10.1109/tmi.2023.3309874,,fusion,Adversarially Trained Persistent Homology Based Graph Convolutional Network for Disease Identification Using Brain Connectivity
+B1538,10.1109/tmi.2024.3363014,13,component,Spatio-Temporal Graph Hubness Propagation Model for Dynamic Brain Network Classification
+B1554,10.1109/tmi.2025.3584231,23,component,Interpretable Dynamic Brain Network Analysis With Functional and Structural Priors
+B1557,10.1109/tmi.2025.3617310,24,component,dFCExpert: Learning Dynamic Functional Connectivity Patterns With Modularity and State Experts
+B1595,10.1109/tnsre.2023.3275608,16,component,MSTGC: Multi-Channel Spatio-Temporal Graph Convolution Network for Multi-Modal Brain Networks Fusion
+B1612,10.1109/tnsre.2024.3450443,18,component,A Novel Method to Identify Mild Cognitive Impairment Using Dynamic Spatio-Temporal Graph Neural Network
+B1616,10.1109/tnsre.2025.3564983,14,component,Enhancing Neurodegenerative Disease Diagnosis Through Confidence-Driven Dynamic Spatio-Temporal Convolutional Network
+B1641,10.1109/tsipn.2025.3577354,,fusion,Multimodal Graph Convolutional Network on Brain Structure and Function in Adolescent Anxiety and Depression
+B1722,10.1145/3729243,,fusion,Joint Structural-Functional Brain Graph Transformer
+B1765,10.1186/s13040-024-00409-6,,fusion,TGNet: tensor-based graph convolutional networks for multimodal brain network analysis
+B1770,10.1186/s40708-026-00318-w,,fusion,Cross-attention-guided subject-adaptive graph learning for multimodal autism classification: integrating structural and functional MRI data
+B1862,10.3389/fnins.2021.741489,,fusion,Multimodal Brain Connectomics-Based Prediction of Parkinson’s Disease Using Graph Attention Networks
+B1875,10.3389/fnins.2023.1140801,31,fusion,Discriminative analysis of schizophrenia patients using graph convolutional networks: A combined multimodal MRI and connectomics analysis
+B1918,10.3390/biomedicines13092168,,fusion,DAGMNet: Dual-Branch Attention-Pruned Graph Neural Network for Multimodal sMRI and fMRI Fusion in Autism Prediction

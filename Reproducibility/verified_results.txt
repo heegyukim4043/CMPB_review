@@ -1,0 +1,73 @@
+Supplementary Data D01-D34 | aggregate validation
+One search date | 4,007 rows, 2,111 screened, 691 candidates, 655 assessed, 159 excluded, 8 uncertain, 488 eligible
+B1884 | 10 site contrasts. The 2 means are alternatives only. No double counting.
+Eligible 488 | base (reports, report-question pairs, observations) (260, 323, 1776)
+Extended, including 11 RQ1 sensitivity-only comparisons (262, 325, 1787)
+Re-read 28 pairs | 26 retained as qualitative for that question in 25 reports, 6 in other questions
+RQ1 | median absolute differences in pp: 833 = 2.400, 842 = 2.410, 853 = 2.400
+Explicitly paired 6 | paired and single factor 3 in 2 reports
+  AMNI Fully connected | tremor PC  | n=853 | median 2.400
+  AMNI Fully connected | tremor SR  | n=853 | median 2.400
+  AMNI Fully connected | tremor GCM | n=853 | median 2.470
+  AMNI Threshold       | tremor PC  | n=853 | median 2.400
+  AMNI Threshold       | tremor SR  | n=853 | median 2.400
+  AMNI Threshold       | tremor GCM | n=853 | median 2.470
+  AMNI KNN             | tremor PC  | n=853 | median 2.400
+  AMNI KNN             | tremor SR  | n=853 | median 2.400
+  AMNI KNN             | tremor GCM | n=853 | median 2.480
+RQ2 and RQ3 | n, positive, median pp, reports, positive report medians, median across reports pp
+  expanded 365 325 2.82 59 56 3.145
+  temporal_primary 342 303 2.715 51 48 2.805
+  minus_five 337 298 2.67 48 45 2.4125
+  component_or_factorial 246 222 2.77 31 31 3.1
+  selected 34 33 3.985 15 15 3.53
+  lu_all 46 36 3.21 15 14 3.50
+  kong_added 49 39 3.28 15 14 3.53
+  matched 65 44 2.76 17 15 3.50
+  shared 79 49 2.11 17 13 3.14
+  primary 71 50 3.01 19 17 3.53
+RQ3 | 11 reports with multiple contrasts, 7 all positive, 3 mixed within task, 1 mixed across tasks only
+ Chen delta_vs_strong_pp 14 4 -16.1
+ Chen delta_vs_strong_pp 6 3 -0.45
+ Chen delta_fixed_pp 6 5 1.75
+RQ4 | 444 strict numeric observations from 83 reports. Within 98 reports: perturbation 20, refits 15, sites 9, union 43, perturbation and refits 1
+ABIDE I | 506 participants, 6 sites. Ordered training, original minus mean single-permutation AUROC: mean -0.0208, median -0.0054
+Synthetic controls | ordered 1.0 and paired common order 0.5 for all five seeds
+488 eligible titles and three analysis scopes checked
+ABIDE I | site-wise order averages, S29 masking and S30 seed-pair averages checked
+Ordered training | original 0.54594
+Ordered training | mean_AUROC 0.56673
+Ordered training | AUROC_of_mean 0.57553
+Question coverage | 323 linked, 717 unlinked in contributing reports, 912 in other reports
+Li | 3 conditional clinical associations. Xie | cluster Dice retained in D21 only.
+Decisions | 8 unconfirmed | 3 dates, 3 graph inputs, 1 input and sample alignment, 1 journal version
+Post hoc | issue evidence for three reports yields 491. No change to D01 or D03.
+RQ1 date scenario | matched 839 2.400 pp
+RQ1 date scenario | assuming different names denote the same model 840 2.410 pp
+S3 | by distinct searches 1020, 488, 417, 171, 15. B0361 has 3 rows in 2 searches.
+RQ1 | other targets 25 9.8 pp
+RQ1 | other targets removed 808 2.30 pp
+RQ1 | ACC only 824 2.475 pp
+RQ1 | both restrictions 799 2.32 pp
+S3 | 6 explicit, 134 prior, 108 context, 399 cues, 186 no statement. Total 833.
+S4.1 | pooling added to primary temporal comparisons 321/360 positive, median +2.90 pp
+D26 | 48 distinct comparisons from 7 source tables. D27-D28 | 228 reports, 912 pairs, 726 without a previous contrast-level disposition.
+D29 | RQ1 site 887 2.44 pp
+D29 | RQ1 average 855 2.49 pp
+D29 | RQ2 311 of 350 positive, median +2.81 pp. Site and average rows are alternatives.
+D06 | 27 bibliographic rationales, 13 methods-level records, 3 language exclusions. B1797 English text documented.
+D30 | 1,200 labels, including 138 graph contrasts and 23 explanation observations with recovered task context.
+D31 | 1,629 pairs checked for coverage. Passage review and keyword cues recorded separately.
+Safai | Fig. 4A, C, D, B. Four uncorrected associations. All 16 post hoc clinical rows have r.
+D31 | All 52 D34 IDs matched to 9 pairs. 1,262 pairs remain at search or cue level.
+D30 | 363 targeted source-context checks. 337 RQ1 and 196 RQ2 predictions still provisional.
+D30 | 125 reports, 533 provisional contrasts with task context. G15 and T23 omit 5 and 4 comparisons in separate analyses.
+D32 | 43 scenarios. After omitting 12 task comparisons, 293 of 330 positive, median +2.72 pp.
+D33-D34 | 32 and 52 additional rows. D29 site rows plus D33 and D34 cover 146 observations in 15 reports.
+S33 | 324 of 365 positive without inferred metric, 348 of 389 including it. These targeted additions remain separate.
+G16 and G17 | absolute medians 2.1845 pp in 496 and 2.00 pp in 443 contrasts.
+T24 and T25 | 113/146 (+2.09 pp) and 103/134 (+1.96 pp). In T24 two of eight reports supply 85/146 contrasts.
+T26 | 45/61 (+1.81 pp) in six reports after omitting B1616 and B1263 from T24.
+D03 | Four accuracy pairs in three reports account for eight question-specific rows. Two pairs reverse direction.
+CAS-GNN | 78.75 - 73.43 = 5.32 pp. RQ3 uses 78.75 - 74.24 = 4.51 pp.
+PASS | arithmetic, counts and cross-file links. These tests do not perform independent adjudication or retraining.

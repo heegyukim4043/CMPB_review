@@ -1,0 +1,18 @@
+﻿screen_id,doi,title,sha256,format
+B0010,10.1002/hbm.26255,Explainable fMRI-based Brain Decoding via Spatial Temporal-pyramid Graph Convolutional Network,84a99816132908d674a975a3f10d87d15298c0f85f5fb1809e53cf59bf9ded3c,pdf
+B0349,10.1016/j.bspc.2026.110842,CGFB-GNN: Explainable spatio-temporal GNN for cognition-guided functional brain network,f0ec1d9c875b3e070aac0d945665616f575858fe4e7f29843f7873d0f8d870fa,pdf
+B0366,10.1016/j.bspc.2026.111678,Dynamic causal graph representation learning for neurological disorders recognition,8fa31a1689ac1433587e3c4a75458b8a71b2f9878a8cb770100ba9253b9d6c0f,pdf
+B0435,10.1016/j.eswa.2025.131003,Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection,bfaead9a686fb6c04d20046495883d2dc71a3468f13671e00618e104b096006d,pdf
+B0486,10.1016/j.knosys.2024.112856,Guiding fusion of dynamic functional and effective connectivity in spatio-temporal graph neural network for brain disorder classification,072dc4b025e19365c44889e2b1b2c3f848ae4c2a48f3f30920b920366c5d8b52,pdf
+B0489,10.1016/j.knosys.2026.116036,A causal adversarial graph neural network for multi-center autism spectrum disorder identification,53d40d909c4de5a621b74930f1055bd9405bd7750569ca97820131bd52e0bee1,pdf
+B0558,10.1016/j.neucom.2025.131509,Multi-Modal Dynamic Brain Graph Representation Learning for Brain Disorder Diagnosis Via Temporal Sequence Model,ca82bd12ab90f417a6fca54179c8525515421fa690019ec4b78ee86de56a4a8e,pdf
+B0565,10.1016/j.neucom.2026.133721,Information bottleneck-guided heterogeneous graph learning for interpretable neurodevelopmental disorder diagnosis,8bca277cb3a44ca036f83d8549da8026a99909c5c384f4936e349c87ca9bac9e,pdf
+B0650,10.1016/j.neuroscience.2024.11.030,Combined graph convolutional networks with a multi-connection pattern to identify tremor-dominant Parkinson's disease and Essential tremor with resting tremor,a57c1f2dddfd1dd3de20b09fdf683d7f0358123ba64b64ef7a845c9f6c59dad3,pdf
+B1257,10.1109/JBHI.2024.3366662,Spectral Graph Neural Network-Based Multi-Atlas Brain Network Fusion for Major Depressive Disorder Diagnosis,a5ea0a69507dd9a9ca1aa1f0140f71ddbfd2e8097a778a608ce9a55ceb41e9ce,pdf
+B1501,10.1109/tim.2025.3551032,Long-Interval Spatio-Temporal Graph Convolution for Brain Disease Diagnosis,2980cd008d7ec614929e756455bbf70bcee4839d477dac6882b7debd167fc26d,pdf
+B1503,10.1109/tim.2025.3568941,Multiscale Spatial–Temporal Graph Attention Network for fMRI Brain Disease Classification,c5339e2dcc6a6169a424e74052ffefadce3cb412b5d76e5e6e23b109cc142044,pdf
+B1534,10.1109/tmi.2023.3327283,A Multi-Graph Cross-Attention-Based Region-Aware Feature Fusion Network Using Multi-Template for Brain Disorder Diagnosis,801a8a96f96d6cdfcf3aac459d609ff4aacc0229e7971fe2dcd0abb80ca4c235,pdf
+B1538,10.1109/tmi.2024.3363014,Spatio-Temporal Graph Hubness Propagation Model for Dynamic Brain Network Classification,49a9b7b10443d5f66baae549129d5a319b09349cefd8de2ead3aae1d0fdd3cac,pdf
+B1554,10.1109/tmi.2025.3584231,Interpretable Dynamic Brain Network Analysis With Functional and Structural Priors,2fd39aa6c641d226251bd65bd89508fcdef5f9a01088e19ee4a11b17f7aede76,pdf
+B1616,10.1109/tnsre.2025.3564983,Enhancing Neurodegenerative Disease Diagnosis Through Confidence-Driven Dynamic Spatio-Temporal Convolutional Network,e0b783e444d8b5bb785447e46024e0a0dda0f8799f6aa7ab014409d1971ed507,pdf
+B1800,10.21037/qims-24-578,A brain structure learning-guided multi-view graph representation learning for brain network analysis,284a7a6fefcca45dd3d177927288bb8b364f78de487c922310dc767e6f4eeab8,xml

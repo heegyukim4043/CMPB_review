@@ -1,0 +1,4 @@
+﻿ledger,ledger_rows,D03_rows,matched,only_ledger,only_D03,fields
+D12,833,853,833,0,20,delta_pp
+D13,396,394,394,2,0,value1 + value2 + difference
+D14,85,71,71,14,0,structural_pct + functional_pct + fusion_pct + delta_pp

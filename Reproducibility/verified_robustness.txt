@@ -1,0 +1,16 @@
+D35 verified: 393 rows
+D38 verified: 33 rows
+D36 links to both primary RQ2 pairs: 108, with 17 reversals among 105 positive full contrasts. One link: 0. Neither: 5.
+RQ1_design N 143 833 median 2.40000000 2.52000000 pooled %, equal-report %   positive report medians  omit one, pp 2.30000000 2.55500000 omit one, %
+RQ2_architecture N 59 365 median 2.82000000 3.14500000 pooled %, equal-report % 89.04109589 93.39981931 positive report medians 56 omit one, pp 2.56000000 3.00000000 omit one, % 87.98798799 90.85173502
+RQ2_temporal N 51 342 median 2.71500000 2.80500000 pooled %, equal-report % 88.59649123 93.34488901 positive report medians 48 omit one, pp 2.39500000 2.98000000 omit one, % 87.41935484 90.47619048
+RQ3_all N 19 71 median 3.01000000 3.53000000 pooled %, equal-report % 70.42253521 88.69674185 positive report medians 17 omit one, pp 2.80500000 3.85000000 omit one, % 66.66666667 80.70175439
+RQ3_matched N 17 65 median 2.76000000 3.50000000 pooled %, equal-report % 67.69230769 87.36694678 positive report medians 15 omit one, pp 2.26000000 3.28000000 omit one, % 63.15789474 78.43137255
+RQ4_overlap N 98 464 median   pooled %, equal-report % 1.02040816  positive report medians  omit one, pp omit one, % 0E-8 1.03092784
+D36 reversals / positive, families (any, mean, all) / positive 17 110 17 7 2 61
+contrast units 113 mean I 1.32097345 conditional units 110 weighted reversal % 15.45454545 omission range
+data_source units 8 mean I 0.88791016 conditional units 8 weighted reversal % 10.20833333 omission range 0.65237351 1.07904018
+family units 63 mean I 1.25261905 conditional units 61 weighted reversal % 15.57377049 omission range
+report units 12 mean I 1.19030035 conditional units 12 weighted reversal % 15.52083333 omission range 0.99487311 1.38191856
+Reversal percentage after removing each report 10.00000000 18.08510638
+research_block units 8 mean I 0.78737879 conditional units 8 weighted reversal % 17.51453488 omission range 0.49033766 1.03093290

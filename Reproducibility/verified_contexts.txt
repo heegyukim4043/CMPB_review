@@ -1,0 +1,12 @@
+PASS | 95 source pairs (190 accuracy values) from five reports and four corrected rows. D36 reuses 75 pairs.
+B0435 positive 10 of 12 negative 2
+B0558 positive 1 of 3 negative 2
+B1501 positive 24 of 24 negative 0
+B1554 positive 24 of 24 negative 0
+B1616 positive 22 of 32 negative 10
+Initial | reports 51 | higher 222 of 247 | ties 8 | median pp 2.61
+Primary | reports 51 | higher 303 of 342 | ties 8 | median pp 2.715
+Primary + Table V | reports 51 | higher 307 of 346 | ties 8 | median pp 2.645
+Primary + new reports | reports 54 | higher 325 of 364 | ties 8 | median pp 2.585
+Primary + both | reports 54 | higher 329 of 368 | ties 8 | median pp 2.54
+PASS | RQ1 candidate analysis, 922 comparisons. Primary graph analysis unchanged.

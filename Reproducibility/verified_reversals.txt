@@ -1,0 +1,9 @@
+D40 | d1 > 0 and d0 < 0 pp | 17/110 (15.5%), 5 reports
+D40 | d1 > 0.5 and d0 < -0.5 pp | 12/110 (10.9%), 5 reports
+D40 | d1 > 1 and d0 < -1 pp | 8/110 (7.3%), 4 reports
+D41 | Opposite signs in 15/49 families (30.6%), 4/7 reports. Both negative in 0/49.
+D41 | Equal report weight 24.6%. Seven single-report omissions 17.6% to 36.6%.
+D41 | Excluding B1616 leaves 6/34 families (17.6%).
+D40 | Without B1616, t = 0 pp | 8/80 from 4 reports
+D40 | Without B1616, t = 0.5 pp | 6/80 from 4 reports
+D40 | Without B1616, t = 1 pp | 4/80 from 3 reports

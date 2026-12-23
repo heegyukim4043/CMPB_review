@@ -1,0 +1,21 @@
+﻿study,unit_key,report_id,doi,rq,in_inventory,task,design,arm1,value1,arm2,value2,joint,difference,metric,location,screen_id
+Chu,RQ1-R13-001,SRCH-FBE9C3B0E4B7,10.3389/fninf.2021.802305,RQ1,1,Chu / single GCN / NYU,Atlas,GCNA (AAL),75.8,GCNC (CC200),75.3,,-0.5,Accuracy in percent,JATS Table 2,B1853
+Chu,RQ1-R13-002,SRCH-FBE9C3B0E4B7,10.3389/fninf.2021.802305,RQ1,1,Chu / single GCN / UM,Atlas,GCNA (AAL),73.9,GCNC (CC200),72.5,,-1.4,Accuracy in percent,JATS Table 3,B1853
+Ruan,RQ1-R13-003,SRCH-21EE452720F5,10.1002/cns.70951,RQ1,1,Ruan / MDD,Edge estimator,PC,72.64,GCM,75.47,,2.83,Accuracy in percent,JATS Table 4,B0004
+Ruan,RQ1-R13-004,SRCH-21EE452720F5,10.1002/cns.70951,RQ1,1,Ruan / MDD,Edge estimator,PC,72.64,SR,81.13,,8.49,Accuracy in percent,JATS Table 4,B0004
+Wu,RQ3-R13-001,SRCH-F97EB8146AEF,10.1016/j.eswa.2025.131003,RQ3,1,Wu / ADNI2 NC vs LMCI,Shared phenotype,1. T1 + phenotype,84.65,2. fMRI + phenotype,87.59,97.44,9.85,Accuracy in percent,PDF pp.8-9 Table 3,B0435
+Wu,RQ3-R13-002,SRCH-F97EB8146AEF,10.1016/j.eswa.2025.131003,RQ3,1,Wu / ADNI2 EMCI vs LMCI,Shared phenotype,1. T1 + phenotype,87.27,2. fMRI + phenotype,87.82,95.56,7.74,Accuracy in percent,PDF pp.8-9 Table 4,B0435
+Wu,RQ3-R13-003,SRCH-F97EB8146AEF,10.1016/j.eswa.2025.131003,RQ3,1,Wu / ADNI2 NC vs EMCI,Shared phenotype,1. T1 + phenotype,91.07,2. fMRI + phenotype,89.48,95.39,4.32,Accuracy in percent,PDF pp.8-9 Table 5,B0435
+Wu,RQ3-R13-004,SRCH-F97EB8146AEF,10.1016/j.eswa.2025.131003,RQ3,1,Wu / ADNI2 NC / EMCI / LMCI,Shared phenotype,1. T1 + phenotype,83.02,2. fMRI + phenotype,78.11,92.55,9.53,Accuracy in percent,PDF pp.8-9 Table 6,B0435
+Wu,RQ3-R13-005,SRCH-F97EB8146AEF,10.1016/j.eswa.2025.131003,RQ3,1,Wu / ADNI3 NC vs MCI,Shared phenotype,1. T1 + phenotype,80.99,2. fMRI + phenotype,83.13,87.08,3.95,Accuracy in percent,PDF pp.8-9 Table 7,B0435
+AMNI,RQ1-AMNI-1,SRCH-542C894AE757,10.3389/fninf.2022.856175,RQ1,0,MDD vs HC,Edge construction and sparsity,Fully connected,61.75,Threshold,60.12,,-1.63,Accuracy in percent,"§5.3, Fig. 6, ACC",B1855
+AMNI,RQ1-AMNI-2,SRCH-542C894AE757,10.3389/fninf.2022.856175,RQ1,0,MDD vs HC,Edge construction and sparsity,Fully connected,61.75,KNN,64.95,,3.20,Accuracy in percent,"§5.3, Fig. 6, ACC",B1855
+Tremor,RQ1-Tremor-2,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,DT vs. HCs,Connectivity estimator,PC,89.36,SR,90.36,,1.00,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 1 and 2",B0657
+Tremor,RQ1-Tremor-3,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,DT vs. HCs,Connectivity estimator,PC,89.36,GCM,86.36,,-3.00,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 1 and 3",B0657
+Tremor,RQ1-Tremor-6,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. HCs,Connectivity estimator,PC,79.36,SR,77.36,,-2.00,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 5 and 6",B0657
+Tremor,RQ1-Tremor-7,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. HCs,Connectivity estimator,PC,79.36,GCM,85.91,,6.55,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 5 and 7",B0657
+Tremor,RQ1-Tremor-10,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. DT,Connectivity estimator,PC,85.73,SR,84.82,,-0.91,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 9 and 10",B0657
+Tremor,RQ1-Tremor-11,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. DT,Connectivity estimator,PC,85.73,GCM,86.64,,0.91,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 9 and 11",B0657
+Tremor,RQ1-Tremor-4,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,DT vs. HCs,Connectivity combination and branch changes,PC,89.36,PC_SR_GCM,91.36,,2.00,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 1 and 4",B0657
+Tremor,RQ1-Tremor-8,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. HCs,Connectivity combination and branch changes,PC,79.36,PC_SR_GCM,83.27,,3.91,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 5 and 8",B0657
+Tremor,RQ1-Tremor-12,NEW-26,10.1016/j.parkreldis.2025.108104,RQ1,0,ET vs. DT,Connectivity combination and branch changes,PC,85.73,PC_SR_GCM,85.82,,0.09,Mean accuracy in percent,"PDF p. 4 and Supplementary Table 1, mACC rows 9 and 12",B0657

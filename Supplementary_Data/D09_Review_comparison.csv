@@ -1,0 +1,50 @@
+﻿criterion_id,criterion,Gu_6,Yang_7,Xu_9,Dai_10,Tang_8,Kumar_11,BrainGB_3,Quaak_4,Christodoulou_5,This_review
+A1,Search and screening flow with counts,○,○,△,×,△,×,×,○,○,○
+A2,Reported performance tabulated by primary study,○,○,△,△,△,△,×,○,○,○
+A3,Within-study contrasts extracted as units of synthesis,×,△,×,×,△,×,×,○,○,○
+A4,Direction or size of a within-study performance difference,×,△,×,△,△,×,○,○,○,○
+A5,Concurrent factors audited for individual contrasts,△,△,△,△,△,△,△,×,○,○
+A6,Split unit and shared test conditions checked per contrast,△,△,△,△,△,△,△,△,△,○
+A7,Training-only fitting or test-set tuning audited,△,△,×,△,△,△,△,△,○,○
+A8,Internal and external evaluation reported separately,△,○,△,△,△,△,△,△,○,○
+A9,Uncertainty or sensitivity of the comparison summary,△,△,×,△,×,×,△,△,○,○
+A10,Systematic tracing of review claims to the source comparison,×,×,×,×,×,×,×,×,×,△
+B1,"ROI definition, atlas and parcellation",○,△,○,△,○,△,○,△,×,○
+B2,Adjacency A and node features X specified separately,○,△,○,○,○,△,○,△,×,○
+B3,"Edge estimator, source, sign or weight made explicit",○,△,○,○,○,△,○,×,×,○
+B4,"Thresholds, k-nearest neighbors or density specified",○,△,△,○,○,△,△,×,×,○
+B5,Preprocessing or normalization tied to graph design,△,△,△,○,△,△,○,△,×,○
+B6,New controlled brain-GNN component benchmarks,×,×,×,×,×,×,○,×,×,×
+B7,"Published atlas, edge or threshold contrasts re-extracted",△,×,×,△,△,×,×,×,×,○
+B8,Dependence of the direction on backbone or site,△,×,×,△,△,×,△,×,×,○
+B9,Fitting scope for graph threshold or neighbor count audited,×,×,×,△,×,×,△,×,△,○
+C1,Whole-scan static FC versus within-scan dynamic graphs,△,△,○,△,○,△,△,△,×,○
+C2,Fixed adjacency A with time-varying node features X(t),△,△,△,×,△,△,×,×,×,○
+C3,Window-level adjacency A(t) and snapshot encoding,△,△,○,△,○,△,×,×,×,○
+C4,"Acquisition time, layer-wise rewiring and visit time distinguished",△,△,△,×,△,△,×,×,×,○
+C5,"Window length, stride or overlap recorded",△,×,△,△,△,×,×,×,×,○
+C6,Motion or stationarity checks for dynamic FC,×,×,△,△,△,△,×,×,×,△
+C7,Static–dynamic score changes at fixed task and metric,×,△,△,×,△,×,×,×,×,○
+C8,Chronological versus permuted order of identical windows,×,×,×,×,×,×,×,×,×,○
+C9,Whole-scan and repeated mean-window FC controls separately,×,×,×,×,×,×,×,×,×,△
+C10,Paired order estimate with site-specific uncertainty,×,×,×,×,×,×,×,×,×,△
+D1,Measured MRI distinguished from proxies or same-fMRI views,△,△,○,×,△,△,△,×,×,○
+D2,Fusion organized by stage or integration strategy,△,○,○,×,○,△,×,×,×,○
+D3,"Measured modality mapped to the graph's A, X or branches",×,△,△,×,△,△,△,×,×,○
+D4,Both measured unimodal arms and fusion in one task,×,△,△,×,△,×,×,×,×,○
+D5,Fusion difference against the stronger unimodal arm,×,△,×,×,×,△,×,×,×,○
+D6,Edge source or architecture change recorded between arms,×,△,△,×,△,×,×,×,×,○
+D7,Effect-direction reversals assessed over a full condition grid,×,×,×,×,×,×,×,×,×,○
+D8,Isolated modality effect with independent evaluation verified,×,×,×,×,×,×,×,×,×,×
+D9,Score difference related to within-task overlap of ROI maps,×,×,×,×,×,×,×,×,×,○
+E1,Model attribution and anatomical or clinical plausibility distinguished,△,△,△,△,△,△,△,△,×,○
+E2,Own implementation or code availability explicitly recorded,△,○,△,△,△,△,○,△,×,○
+E3,Selected versus equal-size random masking with scores,△,×,×,×,△,×,×,×,×,○
+E4,Perturbation dose or choice of mask replacement evaluated,×,×,×,×,△,×,×,×,×,○
+E5,Top-K agreement across model initializations quantified,×,×,×,△,△,×,×,×,×,○
+E6,ROI-map agreement across folds or repeated fits quantified,×,×,×,△,△,×,×,×,×,○
+E7,Cross-site map lists compared with a size-matched null,×,×,×,×,×,×,×,×,×,△
+E8,External map overlap assessed with frozen weights,×,×,×,×,×,×,×,×,×,○
+E9,Independent external refit and map agreement demonstrated,×,×,×,×,×,×,×,×,×,×
+E10,Overlap of reference map and assessed samples audited,×,×,×,×,×,×,×,×,×,○
+E11,Map assessed against an independent biological reference,△,△,△,△,△,△,×,×,×,△

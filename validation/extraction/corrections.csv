@@ -1,0 +1,5 @@
+﻿candidate,report,location,task,contrast,unit_key,old_a,old_b,corrected_a,corrected_b,old_diff,new_diff,sign_flip,D36
+A12-133,B1501,p8 Table III,ADNI SMC/EMCI,LII baseline to Ous1,RQ2-CTX-A12-133,79.39,76.15,72.31,76.15,-3.24,3.84,1,
+A12-144,B1501,p8 Table III,PD HC/PIGD-PD,LII Ous2 to Ous4,RQ2-CTX-A12-144,76.11,77.95,76.17,77.95,1.84,1.78,0,C027
+A14-149,B1616,p9 Table III,NC/TDPD,Restore cross-time without attention,RQ2-CTX-A14-149,72.21,81.58,72.27,81.58,9.37,9.31,0,C105
+A14-157,B1616,p9 Table III,NC/TDPD,Restore attention without cross-time,RQ2-CTX-A14-157,72.21,81.21,72.27,81.21,9.00,8.94,0,C103

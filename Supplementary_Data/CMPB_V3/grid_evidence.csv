@@ -1,0 +1,13 @@
+screen_id,doi,table_location,contrasts,gains,reversals,strict_max,families,assumed_research_block,sources,paired_uncertainty,assessment_scope
+B0349,10.1016/j.bspc.2026.110842,p8 Table 3 (x 100),4,4,0,4,2,B0349,ADNI,not established by extracted scores,"ledger consistency, not full text"
+B0435,10.1016/j.eswa.2025.131003,p11 Table 8,8,8,2,8,4,B0435,ADNI,not established by extracted scores,"ledger consistency, not full text"
+B0558,10.1016/j.neucom.2025.131509,pp9-10 Tables 4-5 (x 100),3,2,2,2,3,B0558,ABIDE | ADNI,not established by extracted scores,"ledger consistency, not full text"
+B1436,10.1109/tbme.2026.3670101,p8 Table IV,1,1,0,1,1,B1436,ADNI,not established by extracted scores,"ledger consistency, not full text"
+B1501,10.1109/tim.2025.3551032,p8 Table III,16,16,0,16,8,joint,ADNI | PD,not established by extracted scores,"ledger consistency, not full text"
+B1503,10.1109/tim.2025.3568941,p11 Table IX,5,5,0,5,5,B1503,ABIDE | ADHD200 | ADNI,not established by extracted scores,"ledger consistency, not full text"
+B1538,10.1109/tmi.2024.3363014,p10 Table IV,16,16,3,16,8,joint,ADNI | epilepsy,not established by extracted scores,"ledger consistency, not full text"
+B1554,10.1109/tmi.2025.3584231,p9 Tables IV-V,16,16,0,16,8,joint,ADNI | epilepsy,not established by extracted scores,"ledger consistency, not full text"
+B1557,10.1109/tmi.2025.3617310,p7 Table I last 4 rows,3,3,0,3,3,B1557,ABCD | ABIDE | HCP,not established by extracted scores,"ledger consistency, not full text"
+B1595,10.1109/tnsre.2023.3275608,p9 Table II,8,8,1,8,4,joint,epilepsy,not established by extracted scores,"ledger consistency, not full text"
+B1612,10.1109/tnsre.2024.3450443,p6 Table II,1,1,0,1,1,B1612,Xuanwu,not established by extracted scores,"ledger consistency, not full text"
+B1616,10.1109/tnsre.2025.3564983,p9 Table III,32,30,9,29,16,joint,ADNI | PD,not established by extracted scores,"ledger consistency, not full text"

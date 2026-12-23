@@ -1,0 +1,12 @@
+RQ2 report medians positive / zero / negative 48 1 2 two-sided sign p 2.2666313e-12
+RQ3 report medians positive / zero / negative 17 0 2 two-sided sign p 0.00072860718
+Figure 6A, reports with a conditional reversal 5 of 12
+Fig 6B 0 None 17 110
+Fig 6B 0 B1616 8 80
+Fig 6B 0.5 None 12 110
+Fig 6B 0.5 B1616 6 80
+Fig 6B 1 None 8 110
+Fig 6B 1 B1616 4 80
+Checked D43 and D44. Cell errors independent, no participant-level inference.
+D42: 287 leads across 488 reports, including 176 of 260 contributors.
+D45: 16 additional contrasts. No loss among 16 gains. Illustrative combined fraction 17/126.

@@ -1,0 +1,15 @@
+﻿Screen ID,Set,S7b reference,Bibkey,Title,DOI
+B1538,D36,57,zhu2024,Spatio-Temporal Graph Hubness Propagation Model for Dynamic Brain Network Classification,10.1109/tmi.2024.3363014
+B1612,D36,59,an2024,A Novel Method to Identify Mild Cognitive Impairment Using Dynamic Spatio-Temporal Graph Neural Network,10.1109/tnsre.2024.3450443
+B1501,D36,60,li2025,Long-Interval Spatio-Temporal Graph Convolution for Brain Disease Diagnosis,10.1109/tim.2025.3551032
+B0634,D45,64,li2025c,Multi-channel spatio-temporal graph attention contrastive network for brain disease diagnosis,10.1016/j.neuroimage.2025.121013
+B0435,D36,79,wu2026,Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection,10.1016/j.eswa.2025.131003
+B0349,D36,93,xie2026,CGFB-GNN: Explainable spatio-temporal GNN for cognition-guided functional brain network,10.1016/j.bspc.2026.110842
+B1616,D36,109,yuan2025,Enhancing Neurodegenerative Disease Diagnosis Through Confidence-Driven Dynamic Spatio-Temporal Convolutional Network,10.1109/tnsre.2025.3564983
+B0558,D36,110,lang2025et,Multi-Modal Dynamic Brain Graph Representation Learning for Brain Disorder Diagnosis Via Temporal Sequence Model,10.1016/j.neucom.2025.131509
+B1595,D36,111,xu2023mstgc,MSTGC: Multi-Channel Spatio-Temporal Graph Convolution Network for Multi-Modal Brain Networks Fusion,10.1109/tnsre.2023.3275608
+B1436,D36,112,fu2026mlc,MLC-GCN: Multi-Level Generated Connectome Based GCN for AD Detection,10.1109/tbme.2026.3670101
+B1503,D36,113,liang2025time,Multiscale Spatial–Temporal Graph Attention Network for fMRI Brain Disease Classification,10.1109/tim.2025.3568941
+B1554,D36,114,li2025priors,Interpretable Dynamic Brain Network Analysis With Functional and Structural Priors,10.1109/tmi.2025.3584231
+B1557,D36,115,chen2026dfce,dFCExpert: Learning Dynamic Functional Connectivity Patterns With Modularity and State Experts,10.1109/tmi.2025.3617310
+B0660,Pretraining sensitivity,116,li2026tagsc,Graph pre-trained framework with spatio-temporal importance masking and fine-grained optimizing for neural decoding,10.1016/j.patcog.2025.112006

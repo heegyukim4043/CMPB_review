@@ -1,0 +1,3 @@
+﻿screen_id,doi,page,table,task,D33_full_pair,y00_SRM_TRM,y10_SRM_TAM,y01_SCM_TRM,y11_SCM_TAM,sd00,sd10,sd01,sd11,d1_pp,d0_pp,I_pp,reversal,source_status
+B0660,10.1016/j.patcog.2025.112006,7,3,Rest-HCP,AX031,82.51,81.61,81.18,83.37,1.31,1.75,1.41,1.77,2.19,-0.90,3.09,1,"post hoc candidate, outside D36 and D45, no split verification"
+B0660,10.1016/j.patcog.2025.112006,8,4,Task-HCP,AX032,89.15,89.25,89.17,89.62,0.44,0.50,3.57,0.29,0.45,0.10,0.35,0,"post hoc candidate, outside D36 and D45, no split verification"

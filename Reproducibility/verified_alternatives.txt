@@ -1,0 +1,3 @@
+D39 | 113 contrasts in 63 families. 110 positive full contrasts in 61 families. Two zero alternatives retained.
+D39 | Alternatives 1 | Families, any negative, all negative, both signs: 12 2 2 0
+D39 | Alternatives 2 | Families, any negative, all negative, both signs: 49 15 0 15
